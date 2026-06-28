@@ -1,0 +1,6 @@
+{
+  "name": "Unity Earning Invoice Generator",
+  "description": "Generate ID Activation Invoices for Unity Earning platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
